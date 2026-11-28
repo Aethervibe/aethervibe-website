@@ -14,8 +14,8 @@ export default function Hero() {
 
         <p className="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto mb-10">
           Aethervibe is an independent research shop in New York focused on one narrow question:
-          how transferable clean energy tax credits actually clear <strong className="text-white">below $5 million</strong> —
-          the segment the institutional market doesn&apos;t serve.
+          how transferable clean energy tax credits actually clear <strong className="text-white">below $5 million</strong>
+          {" — "}the segment the institutional market doesn&apos;t serve.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">

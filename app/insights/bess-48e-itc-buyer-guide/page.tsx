@@ -186,7 +186,7 @@ export default function BESSBuyerGuide() {
         <ul>
           <li><strong>PWA compliance is automatic.</strong> Systems under 1MW AC are exempt from prevailing wage requirements by statute. No labor documentation required.</li>
           <li><strong>FEOC compliance is straightforward for 2025 projects.</strong> The Foreign Entity of Concern battery component restrictions were designed to phase in gradually. Projects placed in service in 2025 are generally understood to pre-date the full implementation of FEOC battery content restrictions.</li>
-          <li><strong>Recapture risk is distributed.</strong> A portfolio of 290 individual systems is not a single project. The failure of one system to remain qualified does not trigger recapture on the entire portfolio — only on the proportionate share of that system's credits.</li>
+          <li><strong>Recapture risk is distributed.</strong> A portfolio of hundreds of individual systems is not a single project. The failure of one system to remain qualified does not trigger recapture on the entire portfolio — only on the proportionate share of that system's credits.</li>
           <li><strong>IRS registration is per-system.</strong> Each system is individually registered in IRS Energy Credits Online, providing a direct audit trail from credit amount to physical asset.</li>
         </ul>
 
@@ -200,26 +200,26 @@ export default function BESSBuyerGuide() {
           <div className="space-y-3 text-sm">
             <div className="flex justify-between border-b border-slate-200 pb-2">
               <span className="text-gray-600">§48E ITC credit amount</span>
-              <span className="font-semibold">$3,400,000</span>
+              <span className="font-semibold">$3,000,000</span>
             </div>
             <div className="flex justify-between border-b border-slate-200 pb-2">
               <span className="text-gray-600">Credit rate</span>
               <span className="font-semibold">40% (30% base + 10% Energy Community)</span>
             </div>
             <div className="flex justify-between border-b border-slate-200 pb-2">
-              <span className="text-gray-600">Purchase price (competitively priced)</span>
-              <span className="font-semibold">Available upon inquiry</span>
+              <span className="text-gray-600">Purchase price (illustrative, at 90¢ per credit dollar)</span>
+              <span className="font-semibold">$2,700,000</span>
             </div>
             <div className="flex justify-between border-b border-slate-200 pb-2">
               <span className="text-gray-600">Federal tax liability offset</span>
-              <span className="font-semibold">$3,400,000</span>
+              <span className="font-semibold">$3,000,000</span>
             </div>
             <div className="flex justify-between pt-1">
               <span className="text-gray-600 font-semibold">Effective return</span>
-              <span className="font-bold text-emerald-600">Double-digit return on a U.S. government-backed obligation</span>
+              <span className="font-bold text-emerald-600">$300,000 (~11%) on a federal tax obligation</span>
             </div>
           </div>
-          <p className="text-xs text-gray-400 mt-4">Illustrative. Based on a 290-unit California residential BESS portfolio, 2025 placed-in-service. Actual pricing available upon NDA execution.</p>
+          <p className="text-xs text-gray-400 mt-4">Illustrative example only. All figures are hypothetical; actual market pricing varies by deal size, documentation, and timing.</p>
         </div>
 
         <p>

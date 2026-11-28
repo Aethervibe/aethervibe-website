@@ -201,18 +201,17 @@ export default function WhyMidMarketITCIsOverlooked() {
           As the market matures and the infrastructure around credit transfer becomes more standardized, the opportunity to serve this segment will only grow. The developers are there. The buyers are there. What's been missing is a platform built specifically for the middle.
         </p>
 
-        <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-8 mt-12 not-prose">
-          <h3 className="text-xl font-bold text-[#0F1F3D] mb-3">
-            Aethervibe specializes in ITC transfers between $1M and $30M.
-          </h3>
-          <p className="text-gray-600 mb-6">
-            If you're a clean energy developer with credits to transfer — or a corporate buyer looking for well-documented mid-market opportunities — we'd like to talk.
+        <div className="bg-gradient-to-br from-[#0F1F3D] to-[#1a3a6b] rounded-2xl p-8 mt-12 not-prose text-white text-center">
+          <h3 className="text-2xl font-bold mb-3">Questions about this analysis?</h3>
+          <p className="text-gray-300 mb-6 max-w-lg mx-auto">
+            Aethervibe publishes independent research on transferable clean energy tax credits.
+            If you have a question this article doesn&apos;t answer &mdash; or data that challenges it &mdash; write to us.
           </p>
           <a
-            href="/#contact"
-            className="inline-block bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors"
+            href="mailto:ceo@aethervibe.com"
+            className="inline-block bg-emerald-500 hover:bg-emerald-400 text-white font-semibold px-8 py-4 rounded-xl transition-colors"
           >
-            Get in touch →
+            Email ceo@aethervibe.com &rarr;
           </a>
         </div>
       </div>

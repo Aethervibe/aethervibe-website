@@ -13,8 +13,8 @@ export default function PrivacyPolicy() {
             <h2 className="text-xl font-semibold text-white mb-3">1. Who We Are</h2>
             <p>
               Aethervibe is operated by Aethermind LLC, a limited liability company registered in the
-              United States. We operate an Investment Tax Credit (ITC) transfer marketplace under IRA
-              2022 Section 6418. Our contact email is{" "}
+              United States. We publish research and analysis on transferable clean energy tax
+              credits under IRA 2022 Section 6418. Our contact email is{" "}
               <a href="mailto:ceo@aethervibe.com" className="text-emerald-400 hover:underline">
                 ceo@aethervibe.com
               </a>
@@ -26,8 +26,6 @@ export default function PrivacyPolicy() {
             <h2 className="text-xl font-semibold text-white mb-3">2. Information We Collect</h2>
             <p>We collect information you provide directly when you:</p>
             <ul className="list-disc list-inside mt-2 space-y-1 text-gray-400">
-              <li>Submit the contact form (name, email, company, project details)</li>
-              <li>Book a consultation via Calendly</li>
               <li>Communicate with us by email</li>
             </ul>
             <p className="mt-3">
@@ -39,19 +37,17 @@ export default function PrivacyPolicy() {
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">3. How We Use Your Information</h2>
             <ul className="list-disc list-inside space-y-1 text-gray-400">
-              <li>To respond to your inquiry and facilitate ITC transfer introductions</li>
+              <li>To respond to your inquiry</li>
               <li>To send relevant updates about the ITC market (you may opt out at any time)</li>
-              <li>To improve our platform and marketing</li>
+              <li>To improve the site</li>
             </ul>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">4. Information Sharing</h2>
             <p>
-              We do not sell your personal information. We share information only as necessary to
-              facilitate a transaction (e.g., introducing a developer to a qualified tax buyer) and
-              only with your knowledge. We may share data with service providers (Vercel for hosting,
-              Calendly for scheduling) under confidentiality obligations.
+              We do not sell your personal information. We may share data with service providers
+              (e.g., Vercel for hosting) under confidentiality obligations.
             </p>
           </section>
 

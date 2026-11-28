@@ -8,15 +8,15 @@ export default function Footer() {
               Aether<span className="text-emerald-400">vibe</span>
             </div>
             <p className="text-sm max-w-xs leading-relaxed">
-              The ITC transfer platform connecting clean energy developers with qualified corporate tax buyers.
+              Independent research on transferable clean energy tax credits — focused on the small end of the market.
             </p>
           </div>
 
           <div className="grid grid-cols-2 gap-x-16 gap-y-3 text-sm">
-            <a href="#how-it-works" className="hover:text-white transition-colors">How It Works</a>
-            <a href="#for-sellers" className="hover:text-white transition-colors">For Developers</a>
-            <a href="#for-buyers" className="hover:text-white transition-colors">For Buyers</a>
-            <a href="#contact" className="hover:text-white transition-colors">Contact</a>
+            <a href="/insights" className="hover:text-white transition-colors">Insights</a>
+            <a href="/open-questions" className="hover:text-white transition-colors">Open Questions</a>
+            <a href="/faq" className="hover:text-white transition-colors">FAQ</a>
+            <a href="mailto:ceo@aethervibe.com" className="hover:text-white transition-colors">Contact</a>
           </div>
         </div>
 

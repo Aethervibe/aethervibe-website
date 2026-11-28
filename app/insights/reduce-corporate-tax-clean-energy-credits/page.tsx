@@ -216,7 +216,7 @@ export default function ReduceCorporateTaxCleanEnergy() {
           The other reason: the companies best positioned to facilitate these transactions have historically focused on large institutional deals — $50M and above. Companies with $2M–$20M in annual tax liability were, until recently, effectively locked out. There was simply no efficient market for credits at that scale.
         </p>
         <p>
-          That gap is exactly what Aethervibe was built to address.
+          Why that gap exists — and what it would take to close it — is the subject of much of Aethervibe’s research.
         </p>
 
         <h2>What Does the Process Look Like for a Buyer?</h2>
@@ -230,20 +230,17 @@ export default function ReduceCorporateTaxCleanEnergy() {
           <li><strong>Transaction close</strong> — Wire transfer and credit transfer election filed. Full process: 30–60 days from first conversation</li>
         </ol>
 
-        <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-8 mt-12 not-prose">
-          <h3 className="text-xl font-bold text-[#0F1F3D] mb-3">
-            Find out if ITC purchases make sense for your company
-          </h3>
-          <p className="text-gray-600 mb-6">
-            Aethervibe offers pre-vetted ITC opportunities in the $1M–$30M range for corporate buyers. A 15-minute call is enough to tell you whether this is worth exploring for your tax situation.
+        <div className="bg-gradient-to-br from-[#0F1F3D] to-[#1a3a6b] rounded-2xl p-8 mt-12 not-prose text-white text-center">
+          <h3 className="text-2xl font-bold mb-3">Questions about this analysis?</h3>
+          <p className="text-gray-300 mb-6 max-w-lg mx-auto">
+            Aethervibe publishes independent research on transferable clean energy tax credits.
+            If you have a question this article doesn&apos;t answer &mdash; or data that challenges it &mdash; write to us.
           </p>
           <a
-            href="https://calendly.com/ceo-aethervibe/itc-consultation"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors"
+            href="mailto:ceo@aethervibe.com"
+            className="inline-block bg-emerald-500 hover:bg-emerald-400 text-white font-semibold px-8 py-4 rounded-xl transition-colors"
           >
-            Schedule a 15-minute call →
+            Email ceo@aethervibe.com &rarr;
           </a>
         </div>
       </div>

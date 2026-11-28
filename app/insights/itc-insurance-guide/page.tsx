@@ -372,23 +372,17 @@ export default function ITCInsuranceGuide() {
           All three layers must be in place at closing for a §6418 transaction to meet institutional buyer standards. A transaction with strong documentation but no insurance, or strong insurance but a deficient TCTA, leaves the buyer with incomplete protection.
         </p>
 
-        <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-8 mt-12 not-prose">
-          <h3 className="text-xl font-bold text-[#0F1F3D] mb-3">
-            Have questions about insurance for your §48E deal?
-          </h3>
-          <p className="text-gray-600 mb-2">
-            Aethervibe works with mid-market §48E BESS credit transactions in the $1M–$20M range. We can help sellers understand what documentation is needed for insurance underwriting and connect qualified deals with experienced buyers.
-          </p>
-          <p className="text-gray-600 mb-6">
-            Schedule a 15-minute call to discuss your deal structure and current available inventory.
+        <div className="bg-gradient-to-br from-[#0F1F3D] to-[#1a3a6b] rounded-2xl p-8 mt-12 not-prose text-white text-center">
+          <h3 className="text-2xl font-bold mb-3">Questions about this analysis?</h3>
+          <p className="text-gray-300 mb-6 max-w-lg mx-auto">
+            Aethervibe publishes independent research on transferable clean energy tax credits.
+            If you have a question this article doesn&apos;t answer &mdash; or data that challenges it &mdash; write to us.
           </p>
           <a
-            href="https://calendly.com/ceo-aethervibe/itc-consultation"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors"
+            href="mailto:ceo@aethervibe.com"
+            className="inline-block bg-emerald-500 hover:bg-emerald-400 text-white font-semibold px-8 py-4 rounded-xl transition-colors"
           >
-            Schedule a consultation →
+            Email ceo@aethervibe.com &rarr;
           </a>
         </div>
 

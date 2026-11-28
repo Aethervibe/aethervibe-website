@@ -27,7 +27,7 @@ export default function WhyNow() {
       <div className="max-w-6xl mx-auto">
         <div className="max-w-3xl mb-16">
           <div className="inline-block bg-emerald-500/10 text-emerald-600 text-sm font-semibold px-4 py-1.5 rounded-full mb-6 border border-emerald-500/20">
-            Market Opportunity
+            Market Structure
           </div>
           <h2 className="text-3xl md:text-4xl font-bold text-[#0F1F3D] mb-6 leading-tight">
             Congress Created the Market.<br />
@@ -64,7 +64,7 @@ export default function WhyNow() {
               The gap is real — and it's measurable.
             </h3>
             <p className="text-gray-300 leading-relaxed">
-              Mid-market credits trade at a <span className="text-emerald-400 font-semibold">4–10 cent discount</span> compared to large institutional deals — not because the credits are lower quality, but because no specialized intermediary exists for this tier. That pricing gap is the opportunity Aethervibe is built to close.
+              Mid-market credits trade at a <span className="text-emerald-400 font-semibold">4–10 cent discount</span> compared to large institutional deals — not because the credits are lower quality, but because no specialized infrastructure exists for this tier. Why that gap persists, and what it would take to close it, is the question our research exists to answer.
             </p>
           </div>
         </div>

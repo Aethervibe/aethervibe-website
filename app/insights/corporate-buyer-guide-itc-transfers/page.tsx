@@ -218,10 +218,6 @@ export default function CorporateBuyerGuide() {
         <p>
           The sub-$20M market has historically relied on bilateral introductions and informal broker networks. With Evergrow's closure in September 2025, there is effectively no dedicated marketplace for deals in the $1M–$20M range.
         </p>
-        <p>
-          This is the gap Aethervibe was built to fill. We source clean energy developers with $1M–$30M in ITC credits, complete the pre-vetting process (IRS registration, FEOC review, cost segregation confirmation, insurance coordination), and present buyers with ready-to-close opportunities. Buyers who work with us skip the sourcing and vetting process entirely — saving 4–8 weeks and significant legal overhead.
-        </p>
-
         <h2>Is ITC Purchasing Right for Your Company?</h2>
         <p>
           ITC purchases work best for companies with:
@@ -233,23 +229,17 @@ export default function CorporateBuyerGuide() {
           <li><strong>ESG or clean energy commitments</strong> — Many buyers value the reputational benefit of supporting domestic clean energy infrastructure</li>
         </ul>
 
-        <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-8 mt-12 not-prose">
-          <h3 className="text-xl font-bold text-[#0F1F3D] mb-3">
-            Ready to explore ITC purchases for your company?
-          </h3>
-          <p className="text-gray-600 mb-2">
-            Aethervibe offers pre-vetted ITC opportunities in the $1M–$30M range, with full documentation packages ready for your tax team.
-          </p>
-          <p className="text-gray-600 mb-6">
-            Schedule a 15-minute call to discuss your company's tax profile and current available inventory.
+        <div className="bg-gradient-to-br from-[#0F1F3D] to-[#1a3a6b] rounded-2xl p-8 mt-12 not-prose text-white text-center">
+          <h3 className="text-2xl font-bold mb-3">Questions about this analysis?</h3>
+          <p className="text-gray-300 mb-6 max-w-lg mx-auto">
+            Aethervibe publishes independent research on transferable clean energy tax credits.
+            If you have a question this article doesn&apos;t answer &mdash; or data that challenges it &mdash; write to us.
           </p>
           <a
-            href="https://calendly.com/ceo-aethervibe/itc-consultation"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors"
+            href="mailto:ceo@aethervibe.com"
+            className="inline-block bg-emerald-500 hover:bg-emerald-400 text-white font-semibold px-8 py-4 rounded-xl transition-colors"
           >
-            Schedule a consultation →
+            Email ceo@aethervibe.com &rarr;
           </a>
         </div>
       </div>

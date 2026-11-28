@@ -244,24 +244,17 @@ export default function ITCTransfersVsTaxEquity() {
         <p>
           The institutional end of the market — deals above $25M — is well-served by platforms like Crux Climate and Reunion Infrastructure, and by financial intermediaries at major banks. The mid-market — deals between $1M and $20M — has historically been underserved, with limited infrastructure connecting qualified buyers to vetted sellers.
         </p>
-        <p>
-          Aethervibe operates specifically in this mid-market segment, pre-vetting developers and presenting corporate buyers with ready-to-close opportunities. For buyers new to ITC purchases, this eliminates the sourcing and diligence burden entirely.
-        </p>
-
-        <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-8 mt-12 not-prose">
-          <h3 className="text-xl font-bold text-[#0F1F3D] mb-3">
-            Ready to explore ITC transfers for your company?
-          </h3>
-          <p className="text-gray-600 mb-6">
-            Aethervibe works with corporate buyers in the $1M–$30M range. A 15-minute call is enough to assess whether your company&apos;s tax profile is a fit and what&apos;s currently available in the market.
+        <div className="bg-gradient-to-br from-[#0F1F3D] to-[#1a3a6b] rounded-2xl p-8 mt-12 not-prose text-white text-center">
+          <h3 className="text-2xl font-bold mb-3">Questions about this analysis?</h3>
+          <p className="text-gray-300 mb-6 max-w-lg mx-auto">
+            Aethervibe publishes independent research on transferable clean energy tax credits.
+            If you have a question this article doesn&apos;t answer &mdash; or data that challenges it &mdash; write to us.
           </p>
           <a
-            href="https://calendly.com/ceo-aethervibe/itc-consultation"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors"
+            href="mailto:ceo@aethervibe.com"
+            className="inline-block bg-emerald-500 hover:bg-emerald-400 text-white font-semibold px-8 py-4 rounded-xl transition-colors"
           >
-            Schedule a 15-minute call →
+            Email ceo@aethervibe.com &rarr;
           </a>
         </div>
       </div>

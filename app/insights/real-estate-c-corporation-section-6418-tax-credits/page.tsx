@@ -365,23 +365,17 @@ export default function RealEstateCCorpSection6418() {
           </li>
         </ul>
 
-        <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-8 mt-12 not-prose">
-          <h3 className="text-xl font-bold text-[#0F1F3D] mb-3">
-            Facing a big year on real estate held in a C-corp?
-          </h3>
-          <p className="text-gray-600 mb-6">
-            Aethervibe sources pre-vetted §6418 clean energy credits for
-            closely-held C-corporations. A 15-minute call on your fact pattern is
-            enough to tell you whether a transfer is worth exploring — your own
-            CPA keeps the relationship and gives final approval.
+        <div className="bg-gradient-to-br from-[#0F1F3D] to-[#1a3a6b] rounded-2xl p-8 mt-12 not-prose text-white text-center">
+          <h3 className="text-2xl font-bold mb-3">Questions about this analysis?</h3>
+          <p className="text-gray-300 mb-6 max-w-lg mx-auto">
+            Aethervibe publishes independent research on transferable clean energy tax credits.
+            If you have a question this article doesn&apos;t answer &mdash; or data that challenges it &mdash; write to us.
           </p>
           <a
-            href="https://calendly.com/ceo-aethervibe/itc-consultation"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors"
+            href="mailto:ceo@aethervibe.com"
+            className="inline-block bg-emerald-500 hover:bg-emerald-400 text-white font-semibold px-8 py-4 rounded-xl transition-colors"
           >
-            Talk through your fact pattern →
+            Email ceo@aethervibe.com &rarr;
           </a>
         </div>
 

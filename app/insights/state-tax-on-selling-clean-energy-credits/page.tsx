@@ -400,8 +400,8 @@ export default function StateTaxOnSellingCleanEnergyCredits() {
         </p>
         <p>
           <em>
-            Aethervibe works on Section 6418 credit transfers at the smaller end
-            of the market.
+            Aethervibe researches Section 6418 credit transfers at the smaller
+            end of the market.
           </em>
         </p>
         <p>

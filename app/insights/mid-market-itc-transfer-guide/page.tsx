@@ -329,30 +329,24 @@ export default function MidMarketITCGuide() {
           </p>
 
           <p className="text-gray-700 leading-relaxed mb-10">
-            The mid-market is not underserved because the credits are less valuable. It is underserved because nobody built the infrastructure. That is the problem Aethervibe is solving.
+            The mid-market is not underserved because the credits are less valuable. It is underserved because nobody built the infrastructure. Why nobody has — and whether anyone can — is the question Aethervibe’s research tries to answer.
           </p>
 
           <hr className="border-gray-200 my-10" />
 
           {/* CTA */}
-          <div className="bg-gradient-to-br from-[#0F1F3D] to-[#1a3a6b] rounded-2xl p-8 text-white text-center">
-            <h3 className="text-2xl font-bold mb-3">
-              Ready to Transfer Your ITC Credits?
-            </h3>
+          <div className="bg-gradient-to-br from-[#0F1F3D] to-[#1a3a6b] rounded-2xl p-8 mt-12 not-prose text-white text-center">
+            <h3 className="text-2xl font-bold mb-3">Questions about this analysis?</h3>
             <p className="text-gray-300 mb-6 max-w-lg mx-auto">
-              Aethervibe is built specifically for $1M–$20M ITC transfers. Schedule a 15-minute consultation to discuss your project and get an estimated net proceeds range — no commitment required.
+              Aethervibe publishes independent research on transferable clean energy tax credits.
+              If you have a question this article doesn&apos;t answer &mdash; or data that challenges it &mdash; write to us.
             </p>
             <a
-              href="https://calendly.com/ceo-aethervibe/itc-consultation"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block bg-emerald-500 hover:bg-emerald-400 text-white font-semibold px-8 py-4 rounded-xl transition-colors text-lg"
+              href="mailto:ceo@aethervibe.com"
+              className="inline-block bg-emerald-500 hover:bg-emerald-400 text-white font-semibold px-8 py-4 rounded-xl transition-colors"
             >
-              Schedule a 15-min Consultation →
+              Email ceo@aethervibe.com &rarr;
             </a>
-            <p className="text-gray-400 text-sm mt-4">
-              NY-BEST Member · IRA 2022 §6418 Compliant · Commission at Close Only
-            </p>
           </div>
 
         </div>

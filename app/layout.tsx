@@ -7,33 +7,33 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.aethervibe.com"),
-  title: "Aethervibe — Mid-Market ITC Transfer Marketplace",
+  title: "Aethervibe — Transferable Tax Credit Research",
   description:
-    "Aethervibe is the specialist broker for $1M–$20M Investment Tax Credit (ITC) transfers under IRA Section 6418. We connect verified clean energy developers with qualified corporate tax buyers and close in 30–60 days.",
+    "Independent research on transferable clean energy tax credits under IRA Section 6418 — pricing, diligence costs, and market structure at the small end of the market.",
   alternates: {
     canonical: "https://www.aethervibe.com",
   },
   openGraph: {
     type: "website",
     url: "https://www.aethervibe.com",
-    title: "Aethervibe — Mid-Market ITC Transfer Marketplace",
+    title: "Aethervibe — Transferable Tax Credit Research",
     description:
-      "The specialist broker for $1M–$20M ITC transfers under IRA Section 6418. Verified developers. Qualified buyers. Close in 30–60 days.",
+      "Independent research on transferable clean energy tax credits under IRA Section 6418 — pricing, diligence costs, and market structure at the small end of the market.",
     siteName: "Aethervibe",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Aethervibe — Mid-Market ITC Transfer Marketplace",
+        alt: "Aethervibe — Transferable Tax Credit Research",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aethervibe — Mid-Market ITC Transfer Marketplace",
+    title: "Aethervibe — Transferable Tax Credit Research",
     description:
-      "The specialist broker for $1M–$20M ITC transfers under IRA Section 6418. Verified developers. Qualified buyers. Close in 30–60 days.",
+      "Independent research on transferable clean energy tax credits under IRA Section 6418 — pricing, diligence costs, and market structure at the small end of the market.",
     images: ["/og-image.png"],
   },
 };
@@ -49,25 +49,16 @@ const jsonLd = {
       logo: "https://www.aethervibe.com/og-image.png",
       legalName: "Aethermind LLC",
       description:
-        "Aethervibe is a pure-broker ITC transfer marketplace for $1M–$20M clean energy tax credit transactions under IRA 2022 Section 6418.",
+        "Aethervibe is the research imprint of Aethermind LLC, publishing independent analysis of transferable clean energy tax credits under IRA 2022 Section 6418.",
       contactPoint: {
         "@type": "ContactPoint",
         email: "ceo@aethervibe.com",
-        contactType: "customer service",
+        contactType: "editorial inquiries",
       },
       memberOf: {
         "@type": "Organization",
         name: "NY-BEST — New York Battery and Energy Storage Technology Consortium",
       },
-    },
-    {
-      "@type": "Service",
-      "@id": "https://www.aethervibe.com/#service",
-      name: "Mid-Market ITC Transfer Brokerage",
-      provider: { "@id": "https://www.aethervibe.com/#organization" },
-      description:
-        "Specialist brokerage for $1M–$20M Investment Tax Credit (ITC) transfers under IRA 2022 Section 6418. We match clean energy developers with corporate tax buyers and close in 30–60 days.",
-      areaServed: "US",
     },
     {
       "@type": "WebSite",

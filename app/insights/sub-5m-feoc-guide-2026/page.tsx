@@ -289,18 +289,17 @@ export default function Sub5MFeocGuide2026() {
           The mid-market segment doesn&apos;t have the resources of utility-scale players to absorb regulatory complexity. But it also has structural advantages Big 4 advisors can&apos;t economically serve. Notice 2026-15, once you strip away the headlines, is a framework that rewards specialized attention. That is what boutique intermediation is for.
         </p>
 
-        <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-8 mt-12 not-prose">
-          <h3 className="text-xl font-bold text-[#0F1F3D] mb-3">
-            Aethervibe specializes in ITC transfers from $1M to $30M — including the sub-$5M deals most platforms overlook.
-          </h3>
-          <p className="text-gray-600 mb-6">
-            We are a concentrated-execution boutique for §48E and §48 solar and storage credit transfers — pairing developers who need a home for smaller credits with buyers who want a clean, insured, well-documented position. If you have a credit to place, a tax position to offset, or an FEOC compliance question that doesn&apos;t fit a utility-scale template, we would like to talk.
+        <div className="bg-gradient-to-br from-[#0F1F3D] to-[#1a3a6b] rounded-2xl p-8 mt-12 not-prose text-white text-center">
+          <h3 className="text-2xl font-bold mb-3">Questions about this analysis?</h3>
+          <p className="text-gray-300 mb-6 max-w-lg mx-auto">
+            Aethervibe publishes independent research on transferable clean energy tax credits.
+            If you have a question this article doesn&apos;t answer &mdash; or data that challenges it &mdash; write to us.
           </p>
           <a
-            href="/#contact"
-            className="inline-block bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors"
+            href="mailto:ceo@aethervibe.com"
+            className="inline-block bg-emerald-500 hover:bg-emerald-400 text-white font-semibold px-8 py-4 rounded-xl transition-colors"
           >
-            Get in touch →
+            Email ceo@aethervibe.com &rarr;
           </a>
         </div>
       </div>

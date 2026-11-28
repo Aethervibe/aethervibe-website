@@ -365,23 +365,17 @@ export default function TCTALegalGuide() {
           The TCTA governs the relationship between seller and buyer for the life of the 5-year recapture period. Every other document in the stack is preparation for or execution of the TCTA's obligations.
         </p>
 
-        <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-8 mt-12 not-prose">
-          <h3 className="text-xl font-bold text-[#0F1F3D] mb-3">
-            Have a §6418 deal you are preparing to market?
-          </h3>
-          <p className="text-gray-600 mb-2">
-            Aethervibe works with energy storage developers in the mid-market — $1M to $20M in credits — to connect qualified projects with corporate buyers.
-          </p>
-          <p className="text-gray-600 mb-6">
-            We can walk through the documentation checklist, help you understand buyer expectations, and introduce you to transaction counsel with §6418 experience.
+        <div className="bg-gradient-to-br from-[#0F1F3D] to-[#1a3a6b] rounded-2xl p-8 mt-12 not-prose text-white text-center">
+          <h3 className="text-2xl font-bold mb-3">Questions about this analysis?</h3>
+          <p className="text-gray-300 mb-6 max-w-lg mx-auto">
+            Aethervibe publishes independent research on transferable clean energy tax credits.
+            If you have a question this article doesn&apos;t answer &mdash; or data that challenges it &mdash; write to us.
           </p>
           <a
-            href="https://calendly.com/ceo-aethervibe/itc-consultation"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors"
+            href="mailto:ceo@aethervibe.com"
+            className="inline-block bg-emerald-500 hover:bg-emerald-400 text-white font-semibold px-8 py-4 rounded-xl transition-colors"
           >
-            Schedule a consultation →
+            Email ceo@aethervibe.com &rarr;
           </a>
         </div>
 

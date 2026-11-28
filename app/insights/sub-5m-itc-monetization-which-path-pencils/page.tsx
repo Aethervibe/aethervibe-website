@@ -301,18 +301,17 @@ export default function Sub5MITCMonetizationWhichPathPencils() {
           None of this is obscure. All of it is the kind of optimization that quietly disappears when small developers go to market alone, against fixed costs that don&apos;t scale down.
         </p>
 
-        <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-8 mt-12 not-prose">
-          <h3 className="text-xl font-bold text-[#0F1F3D] mb-3">
-            When to talk to someone like us
-          </h3>
-          <p className="text-gray-600 mb-6">
-            If you&apos;re a developer sitting on a sub-$5M credit and want to think through your monetization path — whether straight transfer makes sense, whether aggregating projects could meaningfully improve your pricing, or how to line up a buyer early enough to unlock bridge financing — that&apos;s exactly the conversation Aethervibe is built for. No hard sell, no obligation; we&apos;d rather have a 20-minute call that saves you from a structural mistake than write you a proposal you don&apos;t need.
+        <div className="bg-gradient-to-br from-[#0F1F3D] to-[#1a3a6b] rounded-2xl p-8 mt-12 not-prose text-white text-center">
+          <h3 className="text-2xl font-bold mb-3">Questions about this analysis?</h3>
+          <p className="text-gray-300 mb-6 max-w-lg mx-auto">
+            Aethervibe publishes independent research on transferable clean energy tax credits.
+            If you have a question this article doesn&apos;t answer &mdash; or data that challenges it &mdash; write to us.
           </p>
           <a
-            href="/#contact"
-            className="inline-block bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors"
+            href="mailto:ceo@aethervibe.com"
+            className="inline-block bg-emerald-500 hover:bg-emerald-400 text-white font-semibold px-8 py-4 rounded-xl transition-colors"
           >
-            Get in touch →
+            Email ceo@aethervibe.com &rarr;
           </a>
         </div>
 

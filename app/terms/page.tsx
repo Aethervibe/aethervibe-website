@@ -12,20 +12,18 @@ export default function TermsOfService() {
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">1. About Aethervibe</h2>
             <p>
-              Aethervibe is operated by Aethermind LLC. We provide a brokerage platform connecting
-              clean energy developers with corporate tax buyers for Investment Tax Credit (ITC)
-              transfers under IRA 2022 Section 6418. We act as a pure intermediary and do not hold
-              credits, funds, or take positions in transactions.
+              Aethervibe is operated by Aethermind LLC. This website publishes research and analysis
+              on transferable clean energy tax credits under IRA 2022 Section 6418. We do not broker
+              transactions, hold credits or funds, or act as an intermediary.
             </p>
           </section>
 
           <section>
-            <h2 className="text-xl font-semibold text-white mb-3">2. Use of the Platform</h2>
+            <h2 className="text-xl font-semibold text-white mb-3">2. Use of the Site</h2>
             <p>By using aethervibe.com, you agree to:</p>
             <ul className="list-disc list-inside mt-2 space-y-1 text-gray-400">
-              <li>Provide accurate and complete information when submitting inquiries</li>
-              <li>Use the platform only for lawful purposes related to ITC transfers</li>
-              <li>Not misrepresent your identity, project details, or tax liability</li>
+              <li>Use the site only for lawful purposes</li>
+              <li>Not misrepresent your identity in any correspondence with us</li>
             </ul>
           </section>
 
@@ -33,17 +31,16 @@ export default function TermsOfService() {
             <h2 className="text-xl font-semibold text-white mb-3">3. No Legal or Tax Advice</h2>
             <p>
               Nothing on this website constitutes legal, tax, or financial advice. All transactions
-              should be reviewed by qualified legal and tax counsel. Aethervibe facilitates
-              introductions and process coordination; it does not provide legal or tax opinions.
+              should be reviewed by qualified legal and tax counsel. Aethervibe publishes research
+              and analysis; it does not provide legal or tax opinions.
             </p>
           </section>
 
           <section>
-            <h2 className="text-xl font-semibold text-white mb-3">4. Broker Fees</h2>
+            <h2 className="text-xl font-semibold text-white mb-3">4. No Offer or Solicitation</h2>
             <p>
-              Aethervibe earns a commission at close. Fee terms are disclosed and agreed upon in
-              writing prior to any transaction. We do not charge upfront fees for introductions or
-              platform access.
+              Nothing on this website is an offer to buy or sell any tax credit or security, or a
+              solicitation of such an offer.
             </p>
           </section>
 

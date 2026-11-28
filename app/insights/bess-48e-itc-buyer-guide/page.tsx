@@ -294,34 +294,17 @@ export default function BESSBuyerGuide() {
           The BESS credit market also remains less picked-over than solar. There are no dominant institutional platforms focused specifically on §48E standalone storage. The intermediary infrastructure for BESS credit transfers is still being built. Buyers who engage now are dealing directly with developers, not competing with institutional tax equity funds for the same credits.
         </p>
 
-        <h2>How Aethervibe Sources §48E BESS Credits</h2>
-        <p>
-          Aethervibe focuses exclusively on mid-market §48E BESS credit transfers in the $500K–$20M range. We work with established residential and commercial energy storage developers who have completed IRS pre-filing registration, obtained independent cost segregation studies, and secured tax credit insurance — before presenting any deal to buyers.
-        </p>
-        <p>
-          Our current available inventory includes a 290-unit California residential BESS portfolio generating $3.4M in §48E credits at a 40% effective rate (30% bonus + 10% Energy Community adder), with IRS registration complete, Marshall & Stevens cost segregation confirmed, and Marsh insurance available at closing.
-        </p>
-        <p>
-          Buyers receive a complete due diligence package within 48 hours of NDA execution. Standard timeline from NDA to close is 3–5 weeks.
-        </p>
-
-        <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-8 mt-12 not-prose">
-          <h3 className="text-xl font-bold text-[#0F1F3D] mb-3">
-            Interested in §48E BESS credits for your 2025 tax year?
-          </h3>
-          <p className="text-gray-600 mb-2">
-            Aethervibe has pre-vetted §48E battery storage ITC opportunities available now, with full documentation packages ready for your tax team.
-          </p>
-          <p className="text-gray-600 mb-6">
-            Schedule a 15-minute call to discuss your company's 2025 tax profile and current available inventory.
+                <div className="bg-gradient-to-br from-[#0F1F3D] to-[#1a3a6b] rounded-2xl p-8 mt-12 not-prose text-white text-center">
+          <h3 className="text-2xl font-bold mb-3">Questions about this analysis?</h3>
+          <p className="text-gray-300 mb-6 max-w-lg mx-auto">
+            Aethervibe publishes independent research on transferable clean energy tax credits.
+            If you have a question this article doesn&apos;t answer &mdash; or data that challenges it &mdash; write to us.
           </p>
           <a
-            href="https://calendly.com/ceo-aethervibe/itc-consultation"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors"
+            href="mailto:ceo@aethervibe.com"
+            className="inline-block bg-emerald-500 hover:bg-emerald-400 text-white font-semibold px-8 py-4 rounded-xl transition-colors"
           >
-            Schedule a consultation →
+            Email ceo@aethervibe.com &rarr;
           </a>
         </div>
 

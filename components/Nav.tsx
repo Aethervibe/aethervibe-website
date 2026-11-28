@@ -14,6 +14,7 @@ export default function Nav() {
         <div className="hidden md:flex items-center gap-8 text-sm font-medium text-gray-600">
           <a href="/insights" className="hover:text-emerald-600 transition-colors">Insights</a>
           <a href="/open-questions" className="hover:text-emerald-600 transition-colors">Open Questions</a>
+          <a href="/about" className="hover:text-emerald-600 transition-colors">About</a>
           <a href="/faq" className="hover:text-emerald-600 transition-colors">FAQ</a>
           <a
             href="mailto:ceo@aethervibe.com"
@@ -34,6 +35,7 @@ export default function Nav() {
         <div className="md:hidden bg-white border-t border-gray-100 px-6 py-4 flex flex-col gap-4 text-sm font-medium text-gray-600">
           <a href="/insights" onClick={() => setOpen(false)}>Insights</a>
           <a href="/open-questions" onClick={() => setOpen(false)}>Open Questions</a>
+          <a href="/about" onClick={() => setOpen(false)}>About</a>
           <a href="/faq" onClick={() => setOpen(false)}>FAQ</a>
           <a href="mailto:ceo@aethervibe.com" onClick={() => setOpen(false)} className="bg-emerald-500 text-white px-4 py-2 rounded-lg text-center">
             Contact

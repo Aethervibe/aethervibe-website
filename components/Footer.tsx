@@ -15,6 +15,7 @@ export default function Footer() {
           <div className="grid grid-cols-2 gap-x-16 gap-y-3 text-sm">
             <a href="/insights" className="hover:text-white transition-colors">Insights</a>
             <a href="/open-questions" className="hover:text-white transition-colors">Open Questions</a>
+            <a href="/about" className="hover:text-white transition-colors">About</a>
             <a href="/faq" className="hover:text-white transition-colors">FAQ</a>
             <a href="mailto:ceo@aethervibe.com" className="hover:text-white transition-colors">Contact</a>
           </div>

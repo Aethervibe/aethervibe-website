@@ -11,6 +11,15 @@ export const metadata: Metadata = {
 
 const articles = [
   {
+    slug: "the-small-end",
+    title: "The Small End: Two Prices for the Same Asset",
+    description:
+      "At the institutional end, quotes cluster around 90 cents. At the very small end, bids land in the 50s and 60s. The gap is not predation — it is the price of indemnity and diligence that don't scale down. The insurance floor, the legal floor, and the two doors out.",
+    date: "December 2026",
+    readTime: "2 min read",
+    tag: "Market Analysis",
+  },
+  {
     slug: "state-tax-on-selling-clean-energy-credits",
     title:
       "Is the Money From Selling a Clean Energy Tax Credit Taxable in Your State?",
